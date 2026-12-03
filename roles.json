@@ -30,7 +30,7 @@
     "Bảo Vệ",
     "🌾",
     "Dân",
-    "Mỗi đêm chọn một người khác nhau để bảo vệ; người đó không thể chết trong đêm ấy.",
+    "Mỗi đêm bảo vệ một người khỏi Sói, được tự bảo vệ, không chọn cùng người hai đêm liên tiếp.",
     "Không quy định trong tài liệu",
     "Bodyguard",
     false
@@ -39,7 +39,7 @@
     "Thần Tình Yêu",
     "🌾",
     "Dân",
-    "Đêm đầu chọn hai người yêu nhau, có thể chọn mình. Một người chết thì người kia chết theo. Nếu khác phe, cặp đôi phải sống sót cuối cùng để thắng.",
+    "Đêm đầu ghép hai người, có thể chọn mình. Cả hai thuộc phe Cặp Đôi, giữ kỹ năng gốc; thắng khi chỉ còn hai người.",
     "Không quy định trong tài liệu",
     "Cupid",
     false
@@ -66,7 +66,7 @@
     "Thợ Săn",
     "🌾",
     "Dân",
-    "Khi chết, được chọn một người chết theo. Nếu chết ban đêm, quản trò chạm vai để báo bạn hành động.",
+    "Mỗi đêm chọn mục tiêu. Chết đêm: mục tiêu chết cùng đêm. Bị vote chết: mục tiêu chết đêm sau nếu ván chưa kết thúc.",
     "Không quy định trong tài liệu",
     "Hunter",
     false
@@ -183,7 +183,7 @@
     "Phù Thủy",
     "🌾",
     "Dân",
-    "Có một bình cứu và một bình giết, mỗi bình dùng một lần trong ván. Có thể dùng cả hai trong cùng một đêm khi quản trò hỏi.",
+    "Một bình cứu và một bình độc mỗi ván. Luôn biết nạn nhân Sói, được tự cứu, dùng cả hai bình cùng đêm.",
     "Không quy định trong tài liệu",
     "Witch",
     false
@@ -219,7 +219,7 @@
     "Ma Sói Thường",
     "🐺",
     "Sói",
-    "Mỗi đêm thức cùng Sói và thống nhất chọn một nạn nhân; có thể không giết ai và không được giết Sói khác.",
+    "Mỗi đêm vote bất kỳ người còn sống, kể cả mình hoặc Sói khác. Hòa hoặc không vote: gia hạn 10 giây rồi chọn ngẫu nhiên nếu cần.",
     "Không quy định trong tài liệu",
     "Werewolf",
     false

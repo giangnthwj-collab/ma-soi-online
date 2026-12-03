@@ -1,3 +1,3 @@
-Ma Sói Online V3
-Upload cả 4 file vào repository cũ, commit main, Render deploy latest commit. Start: node server.js.
-40 vai theo PDF Ultimate Werewolf Deluxe + Wolf Pack. Mẹ Trẻ chưa rõ phe. Cảnh báo tỷ lệ là gợi ý, Tiên Tri bắt buộc. Phòng lưu RAM, mất khi server khởi động lại.
+MA SÓI ONLINE V4 — BẢN THỬ NGHIỆM
+Upload index.html, server.js, roles.json, README.txt lên repository hiện tại. Render: Build Command echo "Ready"; Start Command node server.js. Node 18+; không cần npm install.
+Chỉ chia bài: đủ 40 role. Chơi tự động: 18 role được đánh dấu hỗ trợ. Các role khác chưa triển khai. Chủ phòng luôn tham gia. Lưu bộ bài rồi mọi người bấm sẵn sàng; bắt đầu. Không bắt buộc Tiên Tri hoặc cân bằng. Dữ liệu lưu RAM, mất khi server restart; không có chuyển host tự động. Các lượt đêm có thời lượng cố định; không chọn kỹ năng thì bỏ qua, Sói có ngoại lệ gia hạn và chọn ngẫu nhiên. Bảo vệ chỉ chống Sói. Hoàng tử miễn treo cổ một lần. Các luật chưa xác nhận là giả định thử nghiệm. Không dùng cho ván quan trọng trước khi test nhiều người.
